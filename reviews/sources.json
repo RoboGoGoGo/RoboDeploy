@@ -197,6 +197,311 @@
           "sha256": "d3ae3fd96db12c049c7a2293d8da8f5acf762790c5b07b4f0a5345e60b84098d"
         }
       ]
+    },
+    {
+      "project": "Triton Inference Server",
+      "category": "Model serving and conditional backbone runtimes",
+      "repository": "https://github.com/triton-inference-server/server",
+      "sourceRevision": "8d6ef62246ba681f580483840dc3549b949ecbcf",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/triton-inference-server/server/blob/8d6ef62246ba681f580483840dc3549b949ecbcf/README.md",
+          "sha256": "6bff1983bead5a376759d6bf631b2dfc6d99e3fade28a07a9c27d1de5fcc757d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/triton-inference-server/server/blob/8d6ef62246ba681f580483840dc3549b949ecbcf/LICENSE",
+          "sha256": "179f37347fde9030609578b02539af12bc66b39c291de1c30d8525c6cd390036"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "vLLM",
+      "category": "Model serving and conditional backbone runtimes",
+      "repository": "https://github.com/vllm-project/vllm",
+      "sourceRevision": "da458e79719880a2acba4cfbd16151af369adc60",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/vllm-project/vllm/blob/da458e79719880a2acba4cfbd16151af369adc60/README.md",
+          "sha256": "ba4998a8520051250ec81c60187203745e6bc0b9c197af6e1b6a73143f5e575e"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/vllm-project/vllm/blob/da458e79719880a2acba4cfbd16151af369adc60/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "NVIDIA Model Optimizer",
+      "category": "Inference runtimes and optimization",
+      "repository": "https://github.com/NVIDIA/Model-Optimizer",
+      "sourceRevision": "85ded84cf1ee9d1f870750c379aa3cd2de95ff74",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA/Model-Optimizer/blob/85ded84cf1ee9d1f870750c379aa3cd2de95ff74/README.md",
+          "sha256": "1f17ff2d9de0f02b59d812aef33b231c15b50fc1ec77d5dd6f632551a8af0d10"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA/Model-Optimizer/blob/85ded84cf1ee9d1f870750c379aa3cd2de95ff74/LICENSE",
+          "sha256": "7573d6eaae4742bdb6475c18d034716cb5dc379bd53ad660ac52ac44ba2df204"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "micro-ROS setup",
+      "category": "Embedded robot deployment",
+      "repository": "https://github.com/micro-ROS/micro_ros_setup",
+      "sourceRevision": "f243f3b316a1ae241e2c3220a6324cb670eb6e8f",
+      "defaultBranch": "lyrical",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/micro-ROS/micro_ros_setup/blob/f243f3b316a1ae241e2c3220a6324cb670eb6e8f/README.md",
+          "sha256": "0e3fbcd30025ee17a39b601dec2f580549b3d539f7aeba91f8be9a755b8068c8"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/micro-ROS/micro_ros_setup/blob/f243f3b316a1ae241e2c3220a6324cb670eb6e8f/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "eProsima Fast DDS",
+      "category": "Transport and operational recordings",
+      "repository": "https://github.com/eProsima/Fast-DDS",
+      "sourceRevision": "45c17f70b1a8dde014cf2e6b23dadac7ed1881ae",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/eProsima/Fast-DDS/blob/45c17f70b1a8dde014cf2e6b23dadac7ed1881ae/README.md",
+          "sha256": "6ac013225ee04e4f6261b8ecce81b563ea1bb30adda197668cbbf7225754d1b3"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/eProsima/Fast-DDS/blob/45c17f70b1a8dde014cf2e6b23dadac7ed1881ae/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Eclipse Cyclone DDS",
+      "category": "Transport and operational recordings",
+      "repository": "https://github.com/eclipse-cyclonedds/cyclonedds",
+      "sourceRevision": "1ac6983c44d548d268aa8b8b20b4b7c342d91559",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/eclipse-cyclonedds/cyclonedds/blob/1ac6983c44d548d268aa8b8b20b4b7c342d91559/README.md",
+          "sha256": "a033115c2835c6cd6c6e79844871dfdd2d4e549f0d7882b4db72c37b92db8251"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/eclipse-cyclonedds/cyclonedds/blob/1ac6983c44d548d268aa8b8b20b4b7c342d91559/LICENSE",
+          "sha256": "d4486603568510bb9a1e6c5ee239a46ec513de55593e86176ccd81a5fdd3cfa3"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "rmw_zenoh",
+      "category": "Transport and operational recordings",
+      "repository": "https://github.com/ros2/rmw_zenoh",
+      "sourceRevision": "040f84f551f8eb4c5c9efb2603fc032b38e5a5bb",
+      "defaultBranch": "rolling",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros2/rmw_zenoh/blob/040f84f551f8eb4c5c9efb2603fc032b38e5a5bb/README.md",
+          "sha256": "2a697bdcf95a7eb059fe0622513cf48ae3360a0247fad693539d9a6b2fc65ef7"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros2/rmw_zenoh/blob/040f84f551f8eb4c5c9efb2603fc032b38e5a5bb/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Foxglove SDK",
+      "category": "Telemetry and diagnosis",
+      "repository": "https://github.com/foxglove/foxglove-sdk",
+      "sourceRevision": "3582945608fe078c2b209f7f4076d65c43f818e5",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/foxglove/foxglove-sdk/blob/3582945608fe078c2b209f7f4076d65c43f818e5/README.md",
+          "sha256": "cd32189719f67adedf795c83f79a355c861dcca55557ecd151450c5441f8a210"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/foxglove/foxglove-sdk/blob/3582945608fe078c2b209f7f4076d65c43f818e5/LICENSE",
+          "sha256": "da11235665c17d4c1634072dae92b8ba1b38d6fdde2ccf19a6bbede33253f58d"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Rerun SDK",
+      "category": "Telemetry and diagnosis",
+      "repository": "https://github.com/rerun-io/rerun",
+      "sourceRevision": "6030909218f98a498cae2aeec9588f3b0b5de98e",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/rerun-io/rerun/blob/6030909218f98a498cae2aeec9588f3b0b5de98e/README.md",
+          "sha256": "2ab1951621f1287e3c4cbc151c10c9e7d09c4872920763261a1377648f9f103a"
+        },
+        {
+          "path": "LICENSE-MIT",
+          "url": "https://github.com/rerun-io/rerun/blob/6030909218f98a498cae2aeec9588f3b0b5de98e/LICENSE-MIT",
+          "sha256": "7d3db59468f92d70f176170deacf8ac6858b6d78010a30ae01eba42bac302940"
+        },
+        {
+          "path": "LICENSE-APACHE",
+          "url": "https://github.com/rerun-io/rerun/blob/6030909218f98a498cae2aeec9588f3b0b5de98e/LICENSE-APACHE",
+          "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ROS diagnostics",
+      "category": "Telemetry and diagnosis",
+      "repository": "https://github.com/ros/diagnostics",
+      "sourceRevision": "8a5f59df353af6b3f4b60cbcd1b97d40a5cd4f1f",
+      "defaultBranch": "ros2",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros/diagnostics/blob/8a5f59df353af6b3f4b60cbcd1b97d40a5cd4f1f/README.md",
+          "sha256": "a5d5b223f0cf6498132f48f1891f4e4da9099b07ab6eb5b37a8096cea8d64af1"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros/diagnostics/blob/8a5f59df353af6b3f4b60cbcd1b97d40a5cd4f1f/LICENSE",
+          "sha256": "d9280737a2f3213383ee46fa9a5939a630fc38fc1ca831b8060ef46c7fd5528a"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ros2_controllers",
+      "category": "Robot control and startup",
+      "repository": "https://github.com/ros-controls/ros2_controllers",
+      "sourceRevision": "cdb9fd42ff26bf35ac93ad50d55b2f4d3c61aef2",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros-controls/ros2_controllers/blob/cdb9fd42ff26bf35ac93ad50d55b2f4d3c61aef2/README.md",
+          "sha256": "6a937c493fc31e6b26bfee0082f653e4cf5e2ef20afa8bb0fa851baa4feba76d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros-controls/ros2_controllers/blob/cdb9fd42ff26bf35ac93ad50d55b2f4d3c61aef2/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Isaac ROS DNN Inference",
+      "category": "Vendor inference integration",
+      "repository": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference",
+      "sourceRevision": "a399d95957af9378203900085662ff390655f29f",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference/blob/a399d95957af9378203900085662ff390655f29f/README.md",
+          "sha256": "358fc062b8d9d1b5193a0b811dad970197de336fdbc56918661904bd37f3612f"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference/blob/a399d95957af9378203900085662ff390655f29f/LICENSE",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ROSBridge Suite",
+      "category": "Transport and operational recordings",
+      "repository": "https://github.com/RobotWebTools/rosbridge_suite",
+      "sourceRevision": "707bbb4e30e3fac51db77a09b3ecdfdc7f104161",
+      "defaultBranch": "ros2",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/RobotWebTools/rosbridge_suite/blob/707bbb4e30e3fac51db77a09b3ecdfdc7f104161/README.md",
+          "sha256": "61a613610214a8f857da5e37f47c2c096fe89de1dcd2f9d2a1b8375fde41fe68"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/RobotWebTools/rosbridge_suite/blob/707bbb4e30e3fac51db77a09b3ecdfdc7f104161/LICENSE",
+          "sha256": "b10f4b9ba6d2b0de1caf35fb0f5f5c33027518be9dc0de0192b31f3728c62087"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Foxglove ROS 1 bridge",
+      "category": "Legacy and deprecated interoperability",
+      "repository": "https://github.com/foxglove/ros-foxglove-bridge",
+      "sourceRevision": "42c0ba4fffeec88dc6890dd98ea2590e20bd4370",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/foxglove/ros-foxglove-bridge/blob/42c0ba4fffeec88dc6890dd98ea2590e20bd4370/README.md",
+          "sha256": "b3df43692f27cf4fe070a22cd26d119adf4de2ec54c64c4272f735d788eed524"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/foxglove/ros-foxglove-bridge/blob/42c0ba4fffeec88dc6890dd98ea2590e20bd4370/LICENSE",
+          "sha256": "049d0967dd57648932963933c2202f6819605edad640842250b3fc6adb46d01f"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Isaac ROS NITROS legacy interfaces",
+      "category": "Legacy and deprecated interoperability",
+      "repository": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros",
+      "sourceRevision": "94ada8a17231ec3d333664fc1320faa5e4bd1b7b",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros/blob/94ada8a17231ec3d333664fc1320faa5e4bd1b7b/README.md",
+          "sha256": "c04c7c1fa6f72718d465357cc1bf745b03a6afca9b0bcb00554607a154db56de"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nitros/blob/94ada8a17231ec3d333664fc1320faa5e4bd1b7b/LICENSE",
+          "sha256": "d3ae3fd96db12c049c7a2293d8da8f5acf762790c5b07b4f0a5345e60b84098d"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
     }
   ]
 }
