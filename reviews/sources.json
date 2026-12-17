@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17",
+  "method": "Official source and selected artifact-card inspection; no independent execution",
+  "projects": [
+    {
+      "project": "ONNX Runtime",
+      "category": "Inference runtimes and optimization",
+      "repository": "https://github.com/microsoft/onnxruntime",
+      "sourceRevision": "034f51a68ad5d740e93f96c186a615e3b36f6d81",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/microsoft/onnxruntime/blob/034f51a68ad5d740e93f96c186a615e3b36f6d81/README.md",
+          "sha256": "d9de78283cf00a77f907f2183fb8df1dda8706b79e4ab3517f2a06c6de0c6a4c"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/microsoft/onnxruntime/blob/034f51a68ad5d740e93f96c186a615e3b36f6d81/LICENSE",
+          "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+        }
+      ]
+    },
+    {
+      "project": "OpenVINO",
+      "category": "Inference runtimes and optimization",
+      "repository": "https://github.com/openvinotoolkit/openvino",
+      "sourceRevision": "d6bc92ccd1b6bf68278d1b5861f61a505ad41dd9",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/openvinotoolkit/openvino/blob/d6bc92ccd1b6bf68278d1b5861f61a505ad41dd9/README.md",
+          "sha256": "8bb5835c8674f04a67a326e0136ff4b2913500a1c78cd1e1b154cef5c73f9684"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/openvinotoolkit/openvino/blob/d6bc92ccd1b6bf68278d1b5861f61a505ad41dd9/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "project": "Optimum",
+      "category": "Inference runtimes and optimization",
+      "repository": "https://github.com/huggingface/optimum",
+      "sourceRevision": "483a0ee26954918d1dfbc83fdf6f026bf197255e",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/huggingface/optimum/blob/483a0ee26954918d1dfbc83fdf6f026bf197255e/README.md",
+          "sha256": "da4ec25313652b0fa242d042107b2d04d2e09c71cb0ba401a926a586af42caac"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/huggingface/optimum/blob/483a0ee26954918d1dfbc83fdf6f026bf197255e/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ]
+    },
+    {
+      "project": "TensorRT LLM",
+      "category": "Inference runtimes and optimization",
+      "repository": "https://github.com/NVIDIA/TensorRT-LLM",
+      "sourceRevision": "9dd6fd38251e29c73c767bb3764d61d1163fbba9",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/blob/9dd6fd38251e29c73c767bb3764d61d1163fbba9/README.md",
+          "sha256": "4cfd328fe0cedaccbc24be6afbc3252f6f4dbf8a06bd5f70b25803bef3bec2cc"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA/TensorRT-LLM/blob/9dd6fd38251e29c73c767bb3764d61d1163fbba9/LICENSE",
+          "sha256": "bad3caf73ae611a774ed0bad58e061dd01ed82340e7c1bd5f4422097d48ba495"
+        }
+      ]
+    },
+    {
+      "project": "TensorRT OSS",
+      "category": "Inference runtimes and optimization",
+      "repository": "https://github.com/NVIDIA/TensorRT",
+      "sourceRevision": "4d8a7256ca5efd65fbfa7a7677c4add0daa69697",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA/TensorRT/blob/4d8a7256ca5efd65fbfa7a7677c4add0daa69697/README.md",
+          "sha256": "ea3f1477fafbb4d37f014566f5280538a87102622438b420c9421e24ffb428b7"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA/TensorRT/blob/4d8a7256ca5efd65fbfa7a7677c4add0daa69697/LICENSE",
+          "sha256": "9f532159ec7a844d3dccc25e1dbed5593c7b7f83afa52db3ba623396b04673e0"
+        }
+      ]
+    },
+    {
+      "project": "robot_upstart",
+      "category": "Robot control and startup",
+      "repository": "https://github.com/clearpathrobotics/robot_upstart",
+      "sourceRevision": "cf0a17d4e9c2249f202bf4d92e50b375629f57f2",
+      "defaultBranch": "jazzy",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/clearpathrobotics/robot_upstart/blob/cf0a17d4e9c2249f202bf4d92e50b375629f57f2/README.md",
+          "sha256": "5417e99acd69cf0e1f3326a5a91c5fafe372d8ef33b55fb5886a19672aa37ecd"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/clearpathrobotics/robot_upstart/blob/cf0a17d4e9c2249f202bf4d92e50b375629f57f2/LICENSE",
+          "sha256": "c49418c37709430eb080266a430880e940494247e5a29e2709fdc968e98382f7"
+        }
+      ]
+    },
+    {
+      "project": "ros2_control",
+      "category": "Robot control and startup",
+      "repository": "https://github.com/ros-controls/ros2_control",
+      "sourceRevision": "16836afcf096458e03aff67381bf6170856bd72d",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros-controls/ros2_control/blob/16836afcf096458e03aff67381bf6170856bd72d/README.md",
+          "sha256": "ba234dd4035172c7a514c278f6076d18f295127e309c9dfb66fb07b9ca2ebaad"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros-controls/ros2_control/blob/16836afcf096458e03aff67381bf6170856bd72d/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ]
+    },
+    {
+      "project": "MCAP",
+      "category": "Transport and operational recordings",
+      "repository": "https://github.com/foxglove/mcap",
+      "sourceRevision": "c2f2bc40e1cad04b4bf86021c00762c808dfccc6",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/foxglove/mcap/blob/c2f2bc40e1cad04b4bf86021c00762c808dfccc6/README.md",
+          "sha256": "06591cd3f8e214fade29370702b1a4c7e6ab1df857ee43dc67cb318f40205c76"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/foxglove/mcap/blob/c2f2bc40e1cad04b4bf86021c00762c808dfccc6/LICENSE",
+          "sha256": "da11235665c17d4c1634072dae92b8ba1b38d6fdde2ccf19a6bbede33253f58d"
+        }
+      ]
+    },
+    {
+      "project": "Zenoh",
+      "category": "Transport and operational recordings",
+      "repository": "https://github.com/eclipse-zenoh/zenoh",
+      "sourceRevision": "ad7fd91dfb795b149d9a58c90f3be6a361c001e9",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/eclipse-zenoh/zenoh/blob/ad7fd91dfb795b149d9a58c90f3be6a361c001e9/README.md",
+          "sha256": "233eaf54dca9a766d2ce21c0582471b41aecb42861694b8167c9c17b2831b589"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/eclipse-zenoh/zenoh/blob/ad7fd91dfb795b149d9a58c90f3be6a361c001e9/LICENSE",
+          "sha256": "01a44774f7b1a453595c7c6d7f7308284ba6a1059dc49e14dad6647e1d44a338"
+        }
+      ]
+    },
+    {
+      "project": "Isaac ROS Common",
+      "category": "Vendor infrastructure with separate terms",
+      "repository": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common",
+      "sourceRevision": "57a6485a1322e38791b1cb21c20a9e897fbc50a5",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common/blob/57a6485a1322e38791b1cb21c20a9e897fbc50a5/README.md",
+          "sha256": "b2e4ec993fb70d4b3d246975e4634dbf1cc72dcad80f19983cc33cd3d1c145ca"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common/blob/57a6485a1322e38791b1cb21c20a9e897fbc50a5/LICENSE",
+          "sha256": "d3ae3fd96db12c049c7a2293d8da8f5acf762790c5b07b4f0a5345e60b84098d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common/blob/57a6485a1322e38791b1cb21c20a9e897fbc50a5/LICENSE",
+          "sha256": "d3ae3fd96db12c049c7a2293d8da8f5acf762790c5b07b4f0a5345e60b84098d"
+        }
+      ]
+    }
+  ]
+}

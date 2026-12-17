@@ -1,0 +1,31 @@
+name: Suggest a resource
+description: Propose an official project for the directory
+title: "[Resource] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Official project URL
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Category and why it belongs
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Available artifacts and license evidence
+      description: Link code, designs, weights or data and their terms; state unknowns explicitly.
+    validations:
+      required: true
+  - type: input
+    id: reviewed
+    attributes:
+      label: Date you checked the sources (YYYY-MM-DD)
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation with the project, if any
